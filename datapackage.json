@@ -1,8 +1,8 @@
 {
   "name": "geo-admin1-us",
-  "title": "Natural Earth Admin1 Polygons as GeoJSON",
+  "title": "US state boundaries",
+  "description": "Outlines of the 50 US states and Washington, DC, 51 shapes in all, drawn simply enough for a map of the whole country. From Natural Earth (public domain), as GeoJSON with each state's name and two-letter code.",
   "version": "0.1.0",
-  "description": "Natural Earth Polygons for the states in the United Stated of America",
   "repository": {
     "type": "git",
     "url": "git://github.com/datasets/geo-ne-admin1-us.git"
