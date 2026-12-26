@@ -10,7 +10,7 @@ This dataset covers the United States of America. admin1 are the biggest adminis
 
 The shape of the admin1 have five fields : 
 * name : the common name for this admin1 subdivision
-* id : Natural Earth ``adm1_code`` for the subdivision inside the country. for example `USA-3514` for Minnesota. It is Natural Earth's own code, not a FIPS code
+* id : Natural Earth ``adm1_code`` for the subdivision inside the country, for example `USA-3514` for Minnesota. It is Natural Earth's own code, not a FIPS code
 * state_code : the well known two letter code for the state
 * country : name of the country
 * ISO3166-1-Alpha-3 : three letters iso code of the country
