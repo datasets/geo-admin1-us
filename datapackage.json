@@ -69,5 +69,54 @@
     }
   ],
   "homepage": "http://github.com/datasets/geo-ne-admin1-us",
-  "collection": "geojson"
+  "collection": "geojson",
+  "views": [
+    {
+      "name": "map",
+      "title": "A whole-country map of the United States in a 111 KB file: 50 states and Washington, DC",
+      "description": "Point at a state to see its name and two-letter code. Shapes are simplified, so coastlines are rough up close.",
+      "resources": [
+        "admin1-us"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 460,
+        "projection": {
+          "type": "albersUsa"
+        },
+        "layer": [
+          {
+            "data": {
+              "url": "https://raw.githubusercontent.com/datasets/geo-admin1-us/main/data/admin1-us.geojson",
+              "format": {
+                "type": "json",
+                "property": "features"
+              }
+            },
+            "mark": {
+              "type": "geoshape",
+              "fill": "#c9ced6",
+              "stroke": "#111827",
+              "strokeWidth": 0.5
+            },
+            "encoding": {
+              "tooltip": [
+                {
+                  "field": "properties.name",
+                  "type": "nominal",
+                  "title": "State"
+                },
+                {
+                  "field": "properties.state_code",
+                  "type": "nominal",
+                  "title": "Code"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ]
 }
