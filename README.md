@@ -16,7 +16,7 @@ The shape of the admin1 have five fields :
 * ISO3166-1-Alpha-3 : three letters iso code of the country
 
 [naturalearth]: http://www.naturalearthdata.com/
-[datapackage]: http://dataprotocols.org/data-packages/
+[datapackage]: https://datapackage.org/
 [doc]: http://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/
 
 ## License
