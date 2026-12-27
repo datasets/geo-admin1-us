@@ -17,7 +17,7 @@ The shape of the admin1 have five fields :
 
 [naturalearth]: http://www.naturalearthdata.com/
 [datapackage]: https://datapackage.org/
-[doc]: http://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/
+[doc]: https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-1-states-provinces/
 
 ## License
 
